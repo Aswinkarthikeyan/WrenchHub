@@ -1,0 +1,64 @@
+body{
+    background-color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.mainnav{
+    background-color: black;
+}
+
+.navicons {
+    transition: transform 0.3s ease;
+}
+
+.navicons:hover {
+    transform: scale(1.15);
+}
+
+.bannerbtn{
+    background: #ffa600;
+    color: rgb(102, 25, 25);
+    font-weight: bolder;
+}
+
+.bannerh2{
+    font-size:x-large;
+}
+
+.bannerbtn:hover{
+    transform: translateX(2px);
+    transition: 0.3s ease;
+}
+/*  
+.servicedivs>div{
+    width: 800px;
+}  */
+
+.servicemain{
+    z-index:inherit;
+    background-color: rgba(8, 7, 7, 0.562);
+}
+
+
+
+/* Admin Home */
+
+.adminNavbar{
+    background-color: rgba(39, 39, 82, 0.644);
+}
+
+.adminbody{
+    max-height: max-content;
+
+}
+
+.servicediv{
+    max-height:max-content;
+}
+
+.logoutbtn:hover{
+background-color: red;
+}
+.profEdit:hover{
+    background-color: blue;
+}
